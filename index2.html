@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poster Tributario Completo</title>
+    <meta http-equiv="Content-Security-Policy" content="
+            default-src 'self';
+            img-src 'self' data: blob:;
+            script-src 'self' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://unpkg.com 'unsafe-inline';
+            style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com;
+            font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+            object-src 'none';
+            frame-ancestors 'none';
+            base-uri 'self';
+            connect-src 'self';
+        ">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta http-equiv="Permissions-Policy" content="
+            geolocation=(),
+            microphone=(),
+            camera=(),
+            usb=(),
+            payment=(),
+            vr=(),
+            accelerometer=(),
+            gyroscope=(),
+            magnetometer=()
+        ">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap');
+
+        #zoomWrap {
+            transform: scale(1.0);
+            transform-origin: top center;
+        }
+
+        body {
+            background-color: #333;
+            font-family: 'Roboto Condensed', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .poster {
+            width: 500px;
+            background: white;
+            position: relative;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-superior {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            width: 50px;
+            z-index: 999;
+        }
+
+        .title-font {
+            font-family: 'Oswald', sans-serif;
+        }
+
+        .section-title {
+            background: #166534;
+            color: white;
+            padding: 5px 15px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+            transform: skew(-10deg);
+        }
+
+        .section-title span {
+            display: block;
+            transform: skew(10deg);
+        }
+
+        .img-container {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="poster">
+
+        <img src="imagenes/logo2.webp" class="logo-superior" alt="Logo" crossorigin="anonymous">
+
+        <!-- 1. CABECERA (Imagen Municipalidad) -->
+        <div class="relative h-48">
+            <img src="imagenes/img1.jpg" class="w-full h-full object-cover" crossorigin="anonymous">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 text-white">
+                <p class="text-yellow-400 text-sm font-bold tracking-wider uppercase mb-1">Municipalidad de Puente
+                    Piedra</p>
+                <h1 class="title-font text-4xl leading-none uppercase">Guía de Orientación<br>Tributaria 2025</h1>
+            </div>
+        </div>
+
+
+        <div class="p-5 bg-white border-t border-gray-300">
+            <div class="section-title bg-purple-700">
+                <span>¿Cómo pagar con Yape?</span>
+            </div>
+
+            <div class="space-y-3 text-sm text-gray-700 leading-tight">
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-700 text-white flex items-center justify-center font-bold">
+                        1
+                    </div>
+                    <p>Abre tu app <b>Yape</b> en tu celular y selecciona la opción <b>"Pagar servicios"</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-700 text-white flex items-center justify-center font-bold">
+                        2
+                    </div>
+                    <p>Busca el rubro <b>"Municipalidades"</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-700 text-white flex items-center justify-center font-bold">
+                        3
+                    </div>
+                    <p>Seleccione la <b>Municipalidad </b>que desee realizar el pago.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-700 text-white flex items-center justify-center font-bold">
+                        4
+                    </div>
+                    <p>Ingresa tu <b>Código de Contribuyente</b> o DNI según corresponda.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-purple-700 text-white flex items-center justify-center font-bold">
+                        5
+                    </div>
+                    <p>Confirma el monto a pagar y presiona <b>“Aceptar”</b>.</p>
+                </div>
+
+                <p class="text-xs text-gray-500 mt-3">
+                    Nota: Conserva tu comprobante de pago generado por la app.
+                </p>
+            </div>
+        </div>
+
+        <!-- 7. GUÍA DE PAGO CON SCOTIABANK -->
+        <div class="p-5 bg-white border-t border-gray-300">
+            <div class="section-title bg-red-600">
+                <span>¿Cómo pagar con Scotiabank?</span>
+            </div>
+
+            <div class="space-y-3 text-sm text-gray-700 leading-tight">
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        1
+                    </div>
+                    <p>Ingresa a la app o banca por internet de <b>Scotiabank</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        2
+                    </div>
+                    <p>Selecciona la opción <b>“Pagar”</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        3
+                    </div>
+                    <p>En Pagar, elige <b>servicios o Instituciones</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        4
+                    </div>
+                    <p>Busca y selecciona <b>Municipalidad de Puente Piedra</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        5
+                    </div>
+                    <p>Elige el Tipo de Servicio según corresponda e ingresa tu <b>Código de Contribuyente</b>.</p>
+                </div>
+
+                <div class="flex gap-3 items-start">
+                    <div
+                        class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold">
+                        6
+                    </div>
+                    <p>Verifica el monto, confirma y realiza el pago.</p>
+                </div>
+
+                <p class="text-xs text-gray-500 mt-3">
+                    Nota: Guarda la constancia que emite la app o banca por internet.
+                </p>
+            </div>
+        </div>
+
+        <!-- 5. LUGAR DE PAGO -->
+        <div class="bg-gray-900 text-white p-6 flex items-center justify-between mt-auto">
+            <div>
+                <p class="text-yellow-400 font-bold uppercase text-lg">Lugar de Pago</p>
+
+                <div class="flex items-center gap-2 mt-2">
+                    <!-- Ícono de ubicación -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-red-500" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 11c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z" />
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 22s7-6.373 7-12a7 7 0 10-14 0c0 5.627 7 12 7 12z" />
+                    </svg>
+
+                    <!-- Dirección -->
+                    <p class="text-sm text-gray-300">
+                        Calle 9 de Junio 100 - Puente Piedra
+                    </p>
+                </div>
+            </div>
+
+            <!-- QR (se mantiene igual) -->
+            <div class="bg-white p-2 rounded-lg">
+                <img src="imagenes/qr.png" class="w-24 h-24" crossorigin="anonymous">
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <button id="downloadBtn" class="fixed bottom-4 right-4 bg-green-600 text-white px-4 py-2 rounded">
+        Descargar como imagen
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script>
+        window.addEventListener("load", () => {
+            const btn = document.getElementById("downloadBtn");
+            if (!btn) {
+                console.error("NO EXISTE downloadBtn en el HTML");
+                return;
+            }
+
+            btn.addEventListener("click", async () => {
+                const poster = document.querySelector(".poster");
+
+                if (!poster) {
+                    alert("No se encontró .poster");
+                    return;
+                }
+
+                /** Esperar carga de imágenes **/
+                const imgs = poster.querySelectorAll("img");
+                await Promise.all(
+                    [...imgs].map(img =>
+                        img.complete
+                            ? Promise.resolve()
+                            : new Promise(res => { img.onload = img.onerror = res; })
+                    )
+                );
+
+                try {
+                    const canvas = await html2canvas(poster, {
+                        scale: 3,
+                        useCORS: true,
+                        allowTaint: true,
+                        backgroundColor: "#ffffff"
+                    });
+
+                    const link = document.createElement("a");
+                    link.download = "poster.png";
+                    link.href = canvas.toDataURL("image/png");
+                    link.click();
+
+                } catch (err) {
+                    console.error("ERROR EN HTML2CANVAS:", err);
+                    alert("Error generando la imagen. Revisa la consola.");
+                }
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
